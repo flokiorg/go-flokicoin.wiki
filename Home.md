@@ -33,7 +33,7 @@ Once the block reward falls below 21 $FLC, it will remain fixed at 21 $FLC, prov
 
 ## Inflation Rate Projection After Reward Stabilization
 
-The blockchain inflation rate is projected to decline steadily after the block reward stabilizes at 21 coins per block. Below is a table presenting the inflation rate trajectory over the first 10 years following the reward stabilization:
+With a fixed annual issuance of 11,037,600 FLC (21 FLC × 525 600 blocks), the total supply grows each year while the inflation rate steadily declines:
 
 | Year | Total Supply<br>(million FLC) | Annual Inflation Rate<br>(%) |
 |-----:|-------------------------------:|-----------------------------:|
@@ -49,5 +49,3 @@ The blockchain inflation rate is projected to decline steadily after the block r
 | 10   | 523.82                         | 2.15                          |
 
 ![Projection Inflation rate over 10 years](inflation_rate_over_10_years.png)
-
-As shown, the inflation rate decreases progressively each year as the fixed annual issuance of 11,037,600 coins becomes proportionally smaller relative to the increasing total supply.
